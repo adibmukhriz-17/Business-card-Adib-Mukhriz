@@ -12,3 +12,6 @@
   },
   "devDependencies": {}
 }
+
+<img width="1026" height="566" alt="image" src="https://github.com/user-attachments/assets/2d9ff0aa-fe80-4b4f-85b1-e9bc102de6ab" />
+## Deployed card on Netlify 
