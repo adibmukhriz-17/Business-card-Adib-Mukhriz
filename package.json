@@ -1,0 +1,15 @@
+<html>
+    <head>
+        <link rel="stylesheet" href="styles.css" />
+    </head>
+    <body>
+        <div class="card">
+            <img class="avatar" src="./images/adib_pic.png">
+            <div class="slide-in">
+                    <h3>Adib Mukhriz Abdul Malek</h3>
+                    <p>Aspiring Data Scientist</p>
+                    <h4><a href="#">Budapest, Hungary</a></h4>
+            </div>
+        </div>
+    </body>
+</html>
